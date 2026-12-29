@@ -1,0 +1,4 @@
+Pillow>=10.0
+
+# Optional: enables drag & drop in the GUI
+# tkinterdnd2>=0.4
